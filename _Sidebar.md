@@ -1,25 +1,25 @@
-* Introduction
-* Getting Started
-* Modules 
-  - Array
-  - Collections
-  - Combinators
-  - Constant
-  - Container
-  - Contracts
-  - Core
-  - Curry
-  - Debug
-  - Either
-  - Identity
-  - IO
-  - Left
-  - Lens
-  - Lift
-  - Math
-  - Maybe
-  - Object
-  - Point-free
-  - Right
-  - Seq
-  - String
+* [Introduction]()
+* [Getting Started]()
+* [Modules]() 
+  - [Array]()
+  - [Collections]()
+  - [Combinators]()
+  - [Constant]()
+  - [Container]()
+  - [Contracts]()
+  - [Core]()
+  - [Curry]()
+  - [Debug]()
+  - [Either]()
+  - [Identity]()
+  - [IO]()
+  - [Left]()
+  - [Lens]()
+  - [Lift]()
+  - [Math]()
+  - [Maybe]()
+  - [Object]()
+  - [Point-free]()
+  - [Right]()
+  - [Seq]()
+  - [String]()
